@@ -7,7 +7,10 @@ number theirs differently or lack some functions.
 
 ## Set-up
 
-1. Open `dist/com.ian.hifi-rose.streamDeckPlugin` and let Stream Deck install it.
+You need Windows 10 or later and Stream Deck 7.1 or later. There is no Mac version.
+
+1. Download `com.ian.hifi-rose.streamDeckPlugin` from the
+   [latest release](https://github.com/ianmacd/hifi-rose-deck/releases/latest), open it, and let Stream Deck install it.
 2. Put any **HiFi Rose** action on a key, type the streamer's IP address in its settings, and press **Test**.
 
 The address is shared by every HiFi Rose key. A host name, or `address:port`, works too (the port is 9283 otherwise).
@@ -40,8 +43,10 @@ A getter now and then answers a good request with a bare `ERROR`, so reads are r
 
 ## Development
 
-`npm install`, then `npm run icons` (writes the manifest and PNGs from `src/actions.ts` and `src/art.ts`),
-`npm run build`, `npm test`, `npm run validate` and `npm run pack`.
+To build the package yourself, run `npm install`, `npm run build` and `npm run pack`, then open the file in `dist`.
+
+The other steps are `npm run icons` (writes the manifest and PNGs from `src/actions.ts` and `src/art.ts`),
+`npm test` (after a build) and `npm run validate`.
 `npx tsx scripts/live.ts <address> out.png` shows every action against a real streamer, reading only.
 
 ## Licence
