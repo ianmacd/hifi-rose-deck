@@ -1,0 +1,33 @@
+{
+	"name": "hifi-rose-deck",
+	"private": true,
+	"license": "GPL-3.0-or-later",
+	"type": "module",
+	"scripts": {
+		"build": "rollup -c",
+		"test": "vitest run",
+		"typecheck": "tsc --noEmit",
+		"icons": "tsx scripts/icons.ts",
+		"validate": "streamdeck validate com.ian.hifi-rose.sdPlugin",
+		"pack": "streamdeck pack com.ian.hifi-rose.sdPlugin --force -o dist"
+	},
+	"dependencies": { "@elgato/streamdeck": "^3.0.8" },
+	"devDependencies": {
+		"@elgato/cli": "^1.10.7",
+		"@resvg/resvg-js": "^2.6.2",
+		"@rollup/plugin-commonjs": "^29.0.2",
+		"@rollup/plugin-node-resolve": "^15.2.2",
+		"@rollup/plugin-terser": "^1.0.0",
+		"@rollup/plugin-typescript": "^12.1.0",
+		"@tsconfig/node24": "^24.0.6",
+		"@types/node": "~24.1.0",
+		"@types/ws": "^8.5.0",
+		"rollup": "^4.0.2",
+		"selfsigned": "^2.4.1",
+		"tslib": "^2.6.2",
+		"tsx": "^4.19.0",
+		"typescript": "^5.2.2",
+		"vitest": "^3.2.0",
+		"ws": "^8.18.0"
+	}
+}

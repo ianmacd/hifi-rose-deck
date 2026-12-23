@@ -1,0 +1,557 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"Name": "HiFi Rose",
+	"Version": "1.0.1.0",
+	"Author": "Ian",
+	"Actions": [
+		{
+			"Name": "Home",
+			"UUID": "com.ian.hifi-rose.home",
+			"Icon": "imgs/actions/home/icon",
+			"Tooltip": "Shows the home screen on the streamer.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/home/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Back",
+			"UUID": "com.ian.hifi-rose.back",
+			"Icon": "imgs/actions/back/icon",
+			"Tooltip": "Goes back one screen on the streamer.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/back/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Now Playing screen",
+			"UUID": "com.ian.hifi-rose.now-playing-screen",
+			"Icon": "imgs/actions/now-playing-screen/icon",
+			"Tooltip": "Shows the Now Playing screen on the streamer.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/now-playing-screen/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Clock",
+			"UUID": "com.ian.hifi-rose.clock",
+			"Icon": "imgs/actions/clock/icon",
+			"Tooltip": "Shows the clock on the streamer's screen.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/clock/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Screen on/off",
+			"UUID": "com.ian.hifi-rose.screen",
+			"Icon": "imgs/actions/screen/icon",
+			"Tooltip": "Switches the streamer's screen on or off. The music goes on.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/screen/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Standby",
+			"UUID": "com.ian.hifi-rose.standby",
+			"Icon": "imgs/actions/standby/icon",
+			"Tooltip": "Puts the streamer in standby, or wakes it.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/standby/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Restart",
+			"UUID": "com.ian.hifi-rose.restart",
+			"Icon": "imgs/actions/restart/icon",
+			"Tooltip": "Restarts the streamer. Hold the key for 1.5 seconds.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/restart/key",
+					"ShowTitle": false
+				}
+			],
+			"SupportedInMultiActions": false
+		},
+		{
+			"Name": "Power off",
+			"UUID": "com.ian.hifi-rose.power-off",
+			"Icon": "imgs/actions/power-off/icon",
+			"Tooltip": "Switches the streamer off. Hold the key for 1.5 seconds.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/power-off/key",
+					"ShowTitle": false
+				}
+			],
+			"SupportedInMultiActions": false
+		},
+		{
+			"Name": "Input switch",
+			"UUID": "com.ian.hifi-rose.input-toggle",
+			"Icon": "imgs/actions/input-toggle/icon",
+			"Tooltip": "Switches between two inputs, and shows the one in use.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/input-toggle/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Select input",
+			"UUID": "com.ian.hifi-rose.input-select",
+			"Icon": "imgs/actions/input-select/icon",
+			"Tooltip": "Goes straight to one input. Bright when that input is in use.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/input-select/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "VU meter on/off",
+			"UUID": "com.ian.hifi-rose.vu-toggle",
+			"Icon": "imgs/actions/vu-toggle/icon",
+			"Tooltip": "Switches the VU meter on the streamer's screen on or off, and shows its state.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/vu-toggle/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "VU meter style",
+			"UUID": "com.ian.hifi-rose.vu-style",
+			"Icon": "imgs/actions/vu-style/icon",
+			"Tooltip": "Steps through the VU meter styles, and shows the one in use.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/vu-style/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Previous",
+			"UUID": "com.ian.hifi-rose.previous",
+			"Icon": "imgs/actions/previous/icon",
+			"Tooltip": "Goes to the previous track.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/previous/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Play / Pause",
+			"UUID": "com.ian.hifi-rose.play-pause",
+			"Icon": "imgs/actions/play-pause/icon",
+			"Tooltip": "Plays or pauses. Shows the state and how much of the track has played.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/play-pause/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Next",
+			"UUID": "com.ian.hifi-rose.next",
+			"Icon": "imgs/actions/next/icon",
+			"Tooltip": "Goes to the next track.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/next/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Repeat",
+			"UUID": "com.ian.hifi-rose.repeat",
+			"Icon": "imgs/actions/repeat/icon",
+			"Tooltip": "Steps through the repeat modes, and shows the one in use.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/repeat/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Shuffle",
+			"UUID": "com.ian.hifi-rose.shuffle",
+			"Icon": "imgs/actions/shuffle/icon",
+			"Tooltip": "Switches shuffle on or off, and shows its state.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/shuffle/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Seek",
+			"UUID": "com.ian.hifi-rose.seek",
+			"Icon": "imgs/actions/seek/icon",
+			"Tooltip": "Jumps forward or back in the track by the seconds you choose.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/seek/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Volume up",
+			"UUID": "com.ian.hifi-rose.volume-up",
+			"Icon": "imgs/actions/volume-up/icon",
+			"Tooltip": "Turns the volume up by a step you choose, and shows the level.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/volume-up/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Volume down",
+			"UUID": "com.ian.hifi-rose.volume-down",
+			"Icon": "imgs/actions/volume-down/icon",
+			"Tooltip": "Turns the volume down by a step you choose, and shows the level.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/volume-down/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Set volume",
+			"UUID": "com.ian.hifi-rose.volume-set",
+			"Icon": "imgs/actions/volume-set/icon",
+			"Tooltip": "Goes straight to a volume you choose.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/volume-set/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Mute",
+			"UUID": "com.ian.hifi-rose.mute",
+			"Icon": "imgs/actions/mute/icon",
+			"Tooltip": "Mutes the sound or brings it back, and shows the state.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/mute/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Sleep timer",
+			"UUID": "com.ian.hifi-rose.sleep-timer",
+			"Icon": "imgs/actions/sleep-timer/icon",
+			"Tooltip": "Sets the streamer's sleep timer, and shows the minutes left.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/sleep-timer/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Title",
+			"UUID": "com.ian.hifi-rose.title",
+			"Icon": "imgs/actions/title/icon",
+			"Tooltip": "The title of the track. Press to refresh.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/title/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Album",
+			"UUID": "com.ian.hifi-rose.album",
+			"Icon": "imgs/actions/album/icon",
+			"Tooltip": "The album. Press to refresh.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/album/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Artist",
+			"UUID": "com.ian.hifi-rose.artist",
+			"Icon": "imgs/actions/artist/icon",
+			"Tooltip": "The artist. Press to refresh.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/artist/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Format",
+			"UUID": "com.ian.hifi-rose.format",
+			"Icon": "imgs/actions/format/icon",
+			"Tooltip": "The format of the track, such as PCM 24bits 96kHz. Press to refresh.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/format/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Signal",
+			"UUID": "com.ian.hifi-rose.signal",
+			"Icon": "imgs/actions/signal/icon",
+			"Tooltip": "The source, and the signal it gives. Press to refresh.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/signal/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Streamer",
+			"UUID": "com.ian.hifi-rose.device",
+			"Icon": "imgs/actions/device/icon",
+			"Tooltip": "The streamer's model and firmware. Press to refresh.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/device/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Album cover",
+			"UUID": "com.ian.hifi-rose.cover",
+			"Icon": "imgs/actions/cover/icon",
+			"Tooltip": "The cover of the album that is playing. Press to play or pause.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/cover/key",
+					"ShowTitle": false
+				}
+			]
+		},
+		{
+			"Name": "Volume dial",
+			"UUID": "com.ian.hifi-rose.volume-dial",
+			"Icon": "imgs/actions/volume-dial/icon",
+			"Tooltip": "Turn for volume. Push to mute.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Encoder"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/volume-dial/key",
+					"ShowTitle": false
+				}
+			],
+			"Encoder": {
+				"layout": "layouts/dial.json",
+				"TriggerDescription": {
+					"Rotate": "Volume",
+					"Push": "Mute",
+					"Touch": "Mute"
+				}
+			}
+		},
+		{
+			"Name": "Now playing dial",
+			"UUID": "com.ian.hifi-rose.playing-dial",
+			"Icon": "imgs/actions/playing-dial/icon",
+			"Tooltip": "Shows the cover, title, artist and progress. Push to play or pause, turn to skip.",
+			"PropertyInspectorPath": "ui/settings.html",
+			"Controllers": [
+				"Encoder"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/playing-dial/key",
+					"ShowTitle": false
+				}
+			],
+			"Encoder": {
+				"layout": "layouts/dial.json",
+				"TriggerDescription": {
+					"Rotate": "Previous or next track",
+					"Push": "Play or pause",
+					"Touch": "Play or pause"
+				}
+			}
+		}
+	],
+	"Category": "HiFi Rose",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "Controls a HiFi Rose network streamer, such as the RS151, over your own network.",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.1"
+	},
+	"OS": [
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "24"
+	},
+	"UUID": "com.ian.hifi-rose"
+}

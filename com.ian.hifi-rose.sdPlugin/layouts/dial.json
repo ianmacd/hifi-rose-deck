@@ -1,0 +1,10 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/layout.json",
+	"id": "com.ian.hifi-rose.dial",
+	"items": [
+		{ "key": "icon", "type": "pixmap", "rect": [6, 14, 72, 72] },
+		{ "key": "title", "type": "text", "rect": [86, 12, 110, 24], "alignment": "left", "font": { "size": 16, "weight": 600 }, "color": "#ffffff", "text-overflow": "ellipsis" },
+		{ "key": "value", "type": "text", "rect": [86, 38, 110, 26], "alignment": "left", "font": { "size": 17, "weight": 400 }, "color": "#ffd1e6", "text-overflow": "ellipsis" },
+		{ "key": "bar", "type": "bar", "rect": [86, 72, 106, 10], "value": 0, "subtype": 4, "border_w": 0, "bar_bg_c": "#33303c", "bar_fill_c": "0:#ff4fa3,1:#ffb347" }
+	]
+}

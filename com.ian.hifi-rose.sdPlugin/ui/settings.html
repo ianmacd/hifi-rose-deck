@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+	<head>
+		<meta charset="utf-8" />
+		<title>HiFi Rose</title>
+		<style>
+			body { margin: 0; padding: 10px 14px 16px; background: #2d2d2d; color: #d8d8d8; font: 12px "Segoe UI", Arial, sans-serif; }
+			.row { display: flex; align-items: center; margin: 8px 0; gap: 10px; }
+			[hidden] { display: none; }
+			.row > label { flex: 0 0 104px; text-align: right; color: #969696; }
+			input, select, button { flex: 1; min-width: 0; box-sizing: border-box; height: 28px; padding: 0 8px; border: 1px solid #3d3d3d; border-radius: 4px; background: #1e1e1e; color: #f0f0f0; font: inherit; }
+			input:focus, select:focus, button:focus-visible { outline: 2px solid #ff4f8b; outline-offset: -1px; }
+			input[type="checkbox"] { flex: 0 0 16px; height: 16px; accent-color: #ff4f8b; }
+			button { flex: 0 0 60px; background: #ff4f8b; border-color: #ff4f8b; color: #1b0510; font-weight: 600; cursor: pointer; }
+			h2 { margin: 16px 0 4px; padding-top: 12px; border-top: 1px solid #404040; font-size: 12px; color: #ff8fb8; }
+			p { margin: 4px 0 8px 114px; color: #969696; line-height: 1.4; }
+			#result.good { color: #7dffcf; }
+			#result.bad { color: #ff9a8f; }
+		</style>
+	</head>
+	<body>
+		<div id="own"></div>
+		<h2 id="shared">Streamer (shared by all HiFi Rose keys)</h2>
+		<div class="row"><label for="address">IP address</label><input id="address" placeholder="192.168.1.50" spellcheck="false" autocomplete="off" /><button id="test" type="button">Test</button></div>
+		<p id="result" role="status">In the streamer's own settings, look under network.</p>
+		<div class="row"><label for="volumeLimit">Volume limit</label><input id="volumeLimit" type="number" min="0" max="99" placeholder="None" /></div>
+		<div class="row" id="refresh" hidden><label for="pollSeconds">Refresh every</label><select id="pollSeconds"><option value="2">2 seconds</option><option value="5">5 seconds</option><option value="10">10 seconds</option><option value="15">15 seconds</option><option value="30">30 seconds</option></select></div>
+		<p id="refreshNote" hidden>For all keys and dials that show live information. They are only refreshed while visible, and share their calls to the streamer.</p>
+		<script src="settings.js"></script>
+	</body>
+</html>
