@@ -39,8 +39,8 @@ png(art.plugin(), "imgs/plugin/category-icon", 28);
 const manifest = {
 	$schema: "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
 	Name: "HiFi Rose",
-	Version: "1.0.1.0",
-	Author: "Ian",
+	Version: "1.0.2.0",
+	Author: "Ian Macdonald",
 	Actions: entries.map((e) => ({
 		Name: e.name,
 		UUID: `${UUID}.${e.id}`,
